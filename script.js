@@ -1,19 +1,19 @@
 // Bilingual dictionary — English is always the default language on load.
 const translations = {
   en: {
-    pageTitle: "Katharine Wanderley | IT Intern & Software Developer",
+    pageTitle: "Katharine Wanderley",
     "nav.about": "About",
     "nav.projects": "Projects",
     "nav.skills": "Skills",
     "nav.background": "Background",
     "nav.contact": "Contact",
-    "hero.badge": "IT Intern · Software & Data Development",
+    "hero.badge": "Computing Graduate · Aspiring Software & Data Development",
     "hero.subtitle":
       "Combining a <strong>Higher Diploma in Science in Computing (CCT College)</strong> with a <strong>Master's in Human Health &amp; Environment</strong> and a background in <strong>Nutrition &amp; Food Quality Control</strong> to build structured, practical software solutions.",
     "hero.ctaProjects": "View Projects",
     "card.label": "PROFILE SNAPSHOT",
     "card.roleKey": "Current Role",
-    "card.roleVal": "IT Intern",
+    "card.roleVal": "Room Hire Assistant",
     "card.techKey": "Tech Education",
     "card.mastersKey": "Master's Degree",
     "card.mastersVal": "Human Health & Environment — UFPE/CAV",
@@ -22,7 +22,7 @@ const translations = {
     "about.eyebrow": "01 / ABOUT ME",
     "about.title": "From Health & Scientific Research to Software Engineering",
     "about.p1":
-      "I am an IT Intern and Computing graduate transitioning from a solid academic and professional career in Nutrition and Health Sciences into Software Development.",
+      "I am a Computing graduate transitioning from a solid academic and professional career in Nutrition and Health Sciences into Software Development.",
     "about.p2":
       "My Master's in Human Health and Environment (UFPE/CAV) and Postgraduate Specialization in Food Quality Control (IDE) trained me in analytical thinking, evidence-based problem solving, process standards, and clear communication. Today, through my Higher Diploma in Science in Computing at CCT College, I apply that same discipline to building full-stack web applications, API automations, and structured Java systems.",
     "about.pillar1Title": "Analytical Rigor",
@@ -77,8 +77,8 @@ const translations = {
     "bg.eduHeading": "Education",
     "bg.currentBadge": "Current",
     "bg.prevBadge": "Previous Background",
-    "bg.exp1Title": "IT Intern",
-    "bg.exp1Org": "Information Technology Internship",
+    "bg.exp1Title": "Room Hire Assistant",
+    "bg.exp1Org": "Dublin Chamber of Commerce",
     "bg.exp1Desc":
       "Applying computing fundamentals, software development practices, documentation, and structured problem solving in a real-world IT environment.",
     "bg.exp2Title": "Nutritionist & Food Quality Specialist",
