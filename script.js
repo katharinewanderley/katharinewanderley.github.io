@@ -80,7 +80,7 @@ const translations = {
     "bg.exp1Title": "Room Hire Assistant",
     "bg.exp1Org": "Dublin Chamber of Commerce",
     "bg.exp1Desc":
-      "Applying computing fundamentals, software development practices, documentation, and structured problem solving in a real-world IT environment.",
+      "Supporting corporate events from preparation to completion, including room setup, technical equipment checks, conference support and post-event arrangements.",
     "bg.exp2Title": "Nutritionist & Food Quality Specialist",
     "bg.exp2Org": "Health Sciences, Research & Quality Control",
     "bg.exp2Desc":
