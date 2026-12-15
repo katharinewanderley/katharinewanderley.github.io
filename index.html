@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Katharine Wanderley | IT Intern &amp; Software Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Katharine Angélica Aguiar Wanderley — Higher Diploma in Science in Computing (CCT College), Master's in Human Health &amp; Environment, and B.Sc. in Nutrition."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Katharine Wanderley Home">
+        <span class="brand-mark">KW</span>
+        <span class="brand-text">Katharine Wanderley</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#background" data-i18n="nav.background">Background</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <span class="lang-divider" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang="pt" aria-pressed="false">PT</button>
+        </div>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.badge">IT Intern · Software &amp; Data Development</span>
+          </div>
+
+          <h1 class="hero-title">
+            Katharine Angélica<br />
+            <span class="accent-text">Aguiar Wanderley</span>
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            Combining a <strong>Higher Diploma in Science in Computing (CCT College)</strong> with a
+            <strong>Master's in Human Health &amp; Environment</strong> and a background in
+            <strong>Nutrition &amp; Food Quality Control</strong> to build structured, practical software solutions.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary" data-i18n="hero.ctaProjects">View Projects</a>
+            <a
+              href="https://github.com/katharinewanderley"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/katharine-wanderley-a36202122"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Profile Highlights">
+          <div class="hero-card-header">
+            <span class="mono-label" data-i18n="card.label">PROFILE SNAPSHOT</span>
+            <span class="badge-blue">EN / PT</span>
+          </div>
+          <ul class="snapshot-list">
+            <li>
+              <span class="snapshot-key" data-i18n="card.roleKey">Current Role</span>
+              <span class="snapshot-val" data-i18n="card.roleVal">IT Intern</span>
+            </li>
+            <li>
+              <span class="snapshot-key" data-i18n="card.techKey">Tech Education</span>
+              <span class="snapshot-val">Higher Diploma in Science in Computing — CCT College</span>
+            </li>
+            <li>
+              <span class="snapshot-key" data-i18n="card.mastersKey">Master's Degree</span>
+              <span class="snapshot-val" data-i18n="card.mastersVal">Human Health &amp; Environment — UFPE/CAV</span>
+            </li>
+            <li>
+              <span class="snapshot-key" data-i18n="card.stackKey">Core Stack</span>
+              <span class="snapshot-val">Java · Python · Node.js · MySQL · HTML/CSS/JS</span>
+            </li>
+          </ul>
+          <button type="button" class="print-btn" onclick="window.print()">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/>
+              <rect x="6" y="14" width="12" height="8"/>
+            </svg>
+            <span data-i18n="card.printBtn">Save / Print PDF</span>
+          </button>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="about.eyebrow">01 / ABOUT ME</span>
+          <h2 class="section-title" data-i18n="about.title">From Health &amp; Scientific Research to Software Engineering</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p data-i18n="about.p1">
+              I am an IT Intern and Computing graduate transitioning from a solid academic and professional career in Nutrition and Health Sciences into Software Development.
+            </p>
+            <p data-i18n="about.p2">
+              My Master's in Human Health and Environment (UFPE/CAV) and Postgraduate Specialization in Food Quality Control (IDE) trained me in analytical thinking, evidence-based problem solving, process standards, and clear communication. Today, through my Higher Diploma in Science in Computing at CCT College, I apply that same discipline to building full-stack web applications, API automations, and structured Java systems.
+            </p>
+          </div>
+
+          <div class="pillars-grid">
+            <article class="pillar-card">
+              <div class="pillar-icon">01</div>
+              <h3 data-i18n="about.pillar1Title">Analytical Rigor</h3>
+              <p data-i18n="about.pillar1Text">
+                Scientific research background applied to debugging, data modeling, and algorithmic problem solving.
+              </p>
+            </article>
+            <article class="pillar-card">
+              <div class="pillar-icon">02</div>
+              <h3 data-i18n="about.pillar2Title">Quality Mindset</h3>
+              <p data-i18n="about.pillar2Text">
+                Experience in food quality control translates directly into clean structure, validation, and reliability.
+              </p>
+            </article>
+            <article class="pillar-card">
+              <div class="pillar-icon">03</div>
+              <h3 data-i18n="about.pillar3Title">Domain Bridge</h3>
+              <p data-i18n="about.pillar3Text">
+                Ability to connect real-world health and business workflows with practical technology solutions.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section-tinted" id="projects">
+      <div class="container">
+        <div class="section-header projects-header">
+          <div>
+            <span class="section-eyebrow" data-i18n="projects.eyebrow">02 / SELECTED WORK</span>
+            <h2 class="section-title" data-i18n="projects.title">Featured Technical Projects</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by technology">
+            <button type="button" class="filter-btn active" data-filter="all" data-i18n="projects.filterAll">All</button>
+            <button type="button" class="filter-btn" data-filter="fullstack" data-i18n="projects.filterFullstack">Full-Stack</button>
+            <button type="button" class="filter-btn" data-filter="python" data-i18n="projects.filterPython">Python &amp; APIs</button>
+            <button type="button" class="filter-btn" data-filter="java" data-i18n="projects.filterJava">Java</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: PureBiome E-Commerce -->
+          <article class="project-card" data-category="fullstack">
+            <div class="project-top">
+              <span class="project-type" data-i18n="projects.p1Type">Full-Stack Web Application</span>
+              <span class="project-number">01</span>
+            </div>
+            <h3 class="project-title">PureBiome — Health &amp; Probiotic E-Commerce</h3>
+            <p class="project-desc" data-i18n="projects.p1Desc">
+              Full-stack storefront for gut-health and probiotic nutrition products. Features a multi-page frontend, REST API endpoints for catalog and shopping cart operations, MySQL persistence, and environment-based credential security.
+            </p>
+            <ul class="project-highlights">
+              <li data-i18n="projects.p1H1">REST API routes for products &amp; cart management (/api/products, /api/cart)</li>
+              <li data-i18n="projects.p1H2">Relational MySQL queries with JOIN operations and .env configuration</li>
+              <li data-i18n="projects.p1H3">Responsive multi-page UI: Home, Catalog, Cart, and Checkout</li>
+            </ul>
+            <div class="tech-tags">
+              <span>Node.js</span>
+              <span>Express</span>
+              <span>MySQL</span>
+              <span>HTML5 / CSS3</span>
+              <span>JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a
+                href="https://github.com/katharinewanderley/purebiome-ecommerce"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="repo-link"
+              >
+                <span data-i18n="projects.viewRepo">View Repository</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: SynBiome Automation -->
+          <article class="project-card" data-category="python">
+            <div class="project-top">
+              <span class="project-type" data-i18n="projects.p2Type">Python &amp; Cloud API Automation</span>
+              <span class="project-number">02</span>
+            </div>
+            <h3 class="project-title">SynBiome — Google Sheets &amp; Drive Automation</h3>
+            <p class="project-desc" data-i18n="projects.p2Desc">
+              Python automation workflow built in Jupyter Notebook to manage client and order operations. Authenticates via Google Service Account, updates spreadsheets in real time, generates sequential IDs, and outputs formatted Word documents.
+            </p>
+            <ul class="project-highlights">
+              <li data-i18n="projects.p2H1">Google Sheets &amp; Drive API integration (gspread, google-auth)</li>
+              <li data-i18n="projects.p2H2">Automated .docx record generation (python-docx) and logs/ archival</li>
+              <li data-i18n="projects.p2H3">Sequential ID generators for clients and orders (ORD-1, ORD-2...)</li>
+            </ul>
+            <div class="tech-tags">
+              <span>Python</span>
+              <span>Google Sheets API</span>
+              <span>Google Drive API</span>
+              <span>python-docx</span>
+              <span>Jupyter</span>
+            </div>
+            <div class="project-links">
+              <a
+                href="https://github.com/katharinewanderley/synbiome_sheets_automation"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="repo-link"
+              >
+                <span data-i18n="projects.viewRepo">View Repository</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3: Algorithms & Data Structures -->
+          <article class="project-card" data-category="java">
+            <div class="project-top">
+              <span class="project-type" data-i18n="projects.p3Type">Algorithms &amp; OOP (Java)</span>
+              <span class="project-number">03</span>
+            </div>
+            <h3 class="project-title">School Organisation — Algorithms &amp; Data Structures</h3>
+            <p class="project-desc" data-i18n="projects.p3Desc">
+              Console-based Java system for managing staff records using Object-Oriented Programming and classic data structures. Parses applicant files, sorts records with Merge Sort, searches with Binary Search, and builds a Binary Tree hierarchy.
+            </p>
+            <ul class="project-highlights">
+              <li data-i18n="projects.p3H1">Custom Merge Sort and Binary Search implementations</li>
+              <li data-i18n="projects.p3H2">Level-order Binary Tree (EmployeeTree) calculating node count and height</li>
+              <li data-i18n="projects.p3H3">Modular OOP class hierarchy with Inheritance &amp; Enums</li>
+            </ul>
+            <div class="tech-tags">
+              <span>Java</span>
+              <span>OOP</span>
+              <span>Merge Sort</span>
+              <span>Binary Search</span>
+              <span>Binary Tree</span>
+            </div>
+            <div class="project-links">
+              <a
+                href="https://github.com/katharinewanderley/Algorithms_DataStructures"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="repo-link"
+              >
+                <span data-i18n="projects.viewRepo">View Repository</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="skills.eyebrow">03 / CAPABILITIES</span>
+          <h2 class="section-title" data-i18n="skills.title">Technical Stack &amp; Core Strengths</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3 data-i18n="skills.g1Title">Languages &amp; Web</h3>
+            <div class="skill-chips">
+              <span>Java</span>
+              <span>Python</span>
+              <span>JavaScript</span>
+              <span>SQL</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3 data-i18n="skills.g2Title">Backend, APIs &amp; Data</h3>
+            <div class="skill-chips">
+              <span>Node.js</span>
+              <span>Express.js</span>
+              <span>MySQL</span>
+              <span>REST APIs</span>
+              <span>Google Sheets &amp; Drive API</span>
+              <span>python-docx</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3 data-i18n="skills.g3Title">CS Foundations &amp; Tools</h3>
+            <div class="skill-chips">
+              <span data-i18n="skills.oop">Object-Oriented Programming</span>
+              <span data-i18n="skills.dsa">Data Structures &amp; Algorithms</span>
+              <span>Git &amp; GitHub</span>
+              <span>Jupyter Notebook</span>
+              <span>VS Code / NetBeans</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3 data-i18n="skills.g4Title">Transferable Strengths</h3>
+            <div class="skill-chips">
+              <span data-i18n="skills.research">Scientific Research</span>
+              <span data-i18n="skills.qa">Quality Control &amp; Standards</span>
+              <span data-i18n="skills.health">Health &amp; Nutrition Domain</span>
+              <span data-i18n="skills.docs">Technical Documentation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Experience -->
+    <section class="section section-tinted" id="background">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="bg.eyebrow">04 / EDUCATION &amp; EXPERIENCE</span>
+          <h2 class="section-title" data-i18n="bg.title">Academic &amp; Professional Journey</h2>
+        </div>
+
+        <div class="timeline-columns">
+          <div>
+            <h3 class="column-heading" data-i18n="bg.expHeading">Experience</h3>
+            <div class="timeline">
+              <article class="timeline-item">
+                <span class="timeline-badge current" data-i18n="bg.currentBadge">Current</span>
+                <h4 data-i18n="bg.exp1Title">IT Intern</h4>
+                <p class="timeline-org" data-i18n="bg.exp1Org">Information Technology Internship</p>
+                <p class="timeline-desc" data-i18n="bg.exp1Desc">
+                  Applying computing fundamentals, software development practices, documentation, and structured problem solving in a real-world IT environment.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-badge" data-i18n="bg.prevBadge">Previous Background</span>
+                <h4 data-i18n="bg.exp2Title">Nutritionist &amp; Food Quality Specialist</h4>
+                <p class="timeline-org" data-i18n="bg.exp2Org">Health Sciences, Research &amp; Quality Control</p>
+                <p class="timeline-desc" data-i18n="bg.exp2Desc">
+                  Built strong foundations in evidence-based analysis, quality assurance protocols, stakeholder communication, and interdisciplinary research.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="column-heading" data-i18n="bg.eduHeading">Education</h3>
+            <div class="timeline">
+              <article class="timeline-item">
+                <span class="timeline-badge tech">Computing</span>
+                <h4>Higher Diploma in Science in Computing</h4>
+                <p class="timeline-org">CCT College</p>
+                <p class="timeline-desc" data-i18n="bg.edu1Desc">
+                  Core training in software development, object-oriented programming, algorithms &amp; data structures, databases, and full-stack web technologies.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-badge" data-i18n="bg.postgradBadge">Postgraduate</span>
+                <h4 data-i18n="bg.edu2Title">Specialization in Food Quality Control</h4>
+                <p class="timeline-org">IDE</p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-badge" data-i18n="bg.mastersBadge">Master's Degree</span>
+                <h4 data-i18n="bg.edu3Title">Master's in Human Health and Environment</h4>
+                <p class="timeline-org">UFPE/CAV</p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-badge" data-i18n="bg.gradBadge">Bachelor's Degree</span>
+                <h4 data-i18n="bg.edu4Title">B.Sc. in Nutrition</h4>
+                <p class="timeline-org">UFPE/CAV</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <span class="section-eyebrow light" data-i18n="contact.eyebrow">05 / GET IN TOUCH</span>
+            <h2 class="contact-title" data-i18n="contact.title">Let's Connect</h2>
+            <p class="contact-desc" data-i18n="contact.desc">
+              Open to conversations about software development, IT projects, data automation, and health-tech solutions.
+            </p>
+          </div>
+          <div class="contact-actions">
+            <a
+              href="https://www.linkedin.com/in/katharine-wanderley-a36202122"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-blue"
+            >
+              LinkedIn Profile →
+            </a>
+            <a
+              href="https://github.com/katharinewanderley"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-white-outline"
+            >
+              GitHub (@katharinewanderley) →
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Katharine Angélica Aguiar Wanderley</p>
+      <p class="footer-note" data-i18n="footer.note">Built with HTML, CSS &amp; JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
