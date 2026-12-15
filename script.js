@@ -100,19 +100,19 @@ const translations = {
     "footer.note": "Built with HTML, CSS & JavaScript"
   },
   pt: {
-    pageTitle: "Katharine Wanderley | Estagiária em TI & Desenvolvedora de Software",
+    pageTitle: "Katharine Wanderley",
     "nav.about": "Sobre",
     "nav.projects": "Projetos",
     "nav.skills": "Habilidades",
     "nav.background": "Formação",
     "nav.contact": "Contato",
-    "hero.badge": "Estagiária em TI · Desenvolvimento de Software & Dados",
+    "hero.badge": "Aspirante a Desenvolvedora de Software & Dados",
     "hero.subtitle":
       "Unindo o <strong>Higher Diploma in Science in Computing (CCT College)</strong> ao <strong>Mestrado em Saúde Humana e Meio Ambiente</strong> e à formação em <strong>Nutrição e Controle de Qualidade de Alimentos</strong> para construir soluções de software práticas e estruturadas.",
     "hero.ctaProjects": "Ver Projetos",
     "card.label": "RESUMO DO PERFIL",
     "card.roleKey": "Atuação Atual",
-    "card.roleVal": "Estagiária em TI",
+    "card.roleVal": "Assistente de Eventos",
     "card.techKey": "Formação em TI",
     "card.mastersKey": "Mestrado",
     "card.mastersVal": "Saúde Humana e Meio Ambiente — UFPE/CAV",
@@ -121,7 +121,7 @@ const translations = {
     "about.eyebrow": "01 / SOBRE MIM",
     "about.title": "Da Pesquisa Científica & Saúde para a Engenharia de Software",
     "about.p1":
-      "Sou estagiária em TI e graduada em Ciência da Computação (Higher Diploma), em transição de uma carreira acadêmica e profissional sólida em Nutrição e Ciências da Saúde para o Desenvolvimento de Software.",
+      "Sou graduada em Ciência da Computação (Higher Diploma), em transição de uma carreira acadêmica e profissional sólida em Nutrição e Ciências da Saúde para o Desenvolvimento de Software.",
     "about.p2":
       "Meu Mestrado em Saúde Humana e Meio Ambiente (UFPE/CAV) e minha Pós-Graduação em Controle de Qualidade de Alimentos (IDE) desenvolveram meu raciocínio analítico, resolução de problemas baseada em evidências, foco em padrões de qualidade e comunicação clara. Hoje, com o Higher Diploma in Science in Computing (CCT College), aplico essa mesma disciplina na criação de aplicações web full-stack, automações com APIs e sistemas estruturados em Java.",
     "about.pillar1Title": "Rigor Analítico",
@@ -176,10 +176,10 @@ const translations = {
     "bg.eduHeading": "Formação Acadêmica",
     "bg.currentBadge": "Atual",
     "bg.prevBadge": "Experiência Anterior",
-    "bg.exp1Title": "Estagiária em TI",
-    "bg.exp1Org": "Estágio em Tecnologia da Informação",
+    "bg.exp1Title": "Assistente de Eventos",
+    "bg.exp1Org": "Dublin Chamber of Commerce",
     "bg.exp1Desc":
-      "Aplicação de fundamentos de computação, boas práticas de desenvolvimento, documentação e resolução estruturada de problemas em ambiente real de TI.",
+      "Apoio na organização de eventos corporativos, desde a preparação até à conclusão, incluindo montagem de salas, testes de equipamentos técnicos, suporte durante conferências e tarefas pós-evento.",
     "bg.exp2Title": "Nutricionista & Especialista em Controle de Qualidade",
     "bg.exp2Org": "Ciências da Saúde, Pesquisa & Qualidade",
     "bg.exp2Desc":
